@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" xml:lang="en" aria-labelledby="title description">
+<title id="title">Theory and comparison</title><desc id="description">Practice: Washing up together. Coordination: Who does which work and when?. Interpretation: How is the end marked?.</desc>
+<rect width="960" height="440" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#142532">
+<text x="40" y="63" font-size="34" font-weight="700">Theory and comparison</text>
+<text x="40" y="104" font-size="23">One case addresses several questions</text>
+<path d="M40 126H920" stroke="#b6c0c7" stroke-width="2"/>
+<rect x="40" y="226" width="299" height="118" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="59" y="260" fill="#184b68" font-size="24" font-weight="700">Practice</text>
+<text x="59" y="293" font-size="22"><tspan x="59" dy="0">Washing up together</tspan></text>
+<rect x="584" y="154" width="336" height="113" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="603" y="188" fill="#184b68" font-size="24" font-weight="700">Coordination</text>
+<text x="603" y="221" font-size="22"><tspan x="603" dy="0">Who does which work and</tspan><tspan x="603" dy="27">when?</tspan></text>
+<rect x="584" y="292" width="336" height="113" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="603" y="326" fill="#184b68" font-size="24" font-weight="700">Interpretation</text>
+<text x="603" y="359" font-size="22"><tspan x="603" dy="0">How is the end marked?</tspan></text>
+<path d="M341 282H465V210M465 282V348" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M465 210H570L578 210" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M569 203L578 210L569 217" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M465 348H570L578 348" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M569 341L578 348L569 355" fill="none" stroke="#2b647e" stroke-width="3"/>
+</g></svg>

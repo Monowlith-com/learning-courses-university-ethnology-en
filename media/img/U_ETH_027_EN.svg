@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" xml:lang="en" aria-labelledby="title description">
+<title id="title">Capstone and assessment</title><desc id="description">Design: Question, cases, and four items. Analysis: Comparison and counterevidence. Revision: At least eight points and no zero.</desc>
+<rect width="960" height="440" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#142532">
+<text x="40" y="63" font-size="34" font-weight="700">Capstone and assessment</text>
+<text x="40" y="104" font-size="23">Assess against five criteria</text>
+<path d="M40 126H920" stroke="#b6c0c7" stroke-width="2"/>
+<rect x="40" y="179" width="266" height="149" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="59" y="213" fill="#184b68" font-size="24" font-weight="700">Design</text>
+<text x="59" y="246" font-size="22"><tspan x="59" dy="0">Question, cases,</tspan><tspan x="59" dy="27">and four items</tspan></text>
+<rect x="347" y="179" width="266" height="149" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="366" y="213" fill="#184b68" font-size="24" font-weight="700">Analysis</text>
+<text x="366" y="246" font-size="22"><tspan x="366" dy="0">Comparison and</tspan><tspan x="366" dy="27">counterevidence</tspan></text>
+<rect x="654" y="179" width="266" height="149" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="673" y="213" fill="#184b68" font-size="24" font-weight="700">Revision</text>
+<text x="673" y="246" font-size="22"><tspan x="673" dy="0">At least eight</tspan><tspan x="673" dy="27">points and no zero</tspan></text>
+<path d="M310 253H333L341 253" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M332 246L341 253L332 260" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M617 253H640L648 253" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M639 246L648 253L639 260" fill="none" stroke="#2b647e" stroke-width="3"/>
+</g></svg>

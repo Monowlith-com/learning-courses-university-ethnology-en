@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" xml:lang="en" aria-labelledby="title description">
+<title id="title">Colloquium, research report, and public communication</title><desc id="description">Written: Report and case matrix. Oral: Question and rival analysis. Public: Short summary with evidence limits.</desc>
+<rect width="960" height="440" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#142532">
+<text x="40" y="63" font-size="29" font-weight="700">Colloquium, research report, and public communication</text>
+<text x="40" y="104" font-size="23">Defend the claim in different formats</text>
+<path d="M40 126H920" stroke="#b6c0c7" stroke-width="2"/>
+<rect x="40" y="226" width="299" height="118" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="59" y="260" fill="#184b68" font-size="24" font-weight="700">Written</text>
+<text x="59" y="293" font-size="22"><tspan x="59" dy="0">Report and case matrix</tspan></text>
+<rect x="584" y="154" width="336" height="113" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="603" y="188" fill="#184b68" font-size="24" font-weight="700">Oral</text>
+<text x="603" y="221" font-size="22"><tspan x="603" dy="0">Question and rival</tspan><tspan x="603" dy="27">analysis</tspan></text>
+<rect x="584" y="292" width="336" height="113" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="603" y="326" fill="#184b68" font-size="24" font-weight="700">Public</text>
+<text x="603" y="359" font-size="22"><tspan x="603" dy="0">Short summary with</tspan><tspan x="603" dy="27">evidence limits</tspan></text>
+<path d="M341 282H465V210M465 282V348" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M465 210H570L578 210" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M569 203L578 210L569 217" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M465 348H570L578 348" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M569 341L578 348L569 355" fill="none" stroke="#2b647e" stroke-width="3"/>
+</g></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" xml:lang="en" aria-labelledby="title description">
+<title id="title">Integrating qualitative and quantitative evidence</title><desc id="description">A: 4 completions in 12 contacts. B: 6 completions in 12 contacts. Further evidence: Test reasons for returns.</desc>
+<rect width="960" height="440" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#142532">
+<text x="40" y="63" font-size="31" font-weight="700">Integrating qualitative and quantitative evidence</text>
+<text x="40" y="104" font-size="23">Count people and contacts separately</text>
+<path d="M40 126H920" stroke="#b6c0c7" stroke-width="2"/>
+<text x="55" y="184" fill="#184b68" font-size="25" font-weight="700">A</text>
+<text x="325" y="184" font-size="24">4 completions in 12 contacts</text>
+<path d="M55 207H905" stroke="#c2c9ce"/>
+<text x="55" y="262" fill="#184b68" font-size="25" font-weight="700">B</text>
+<text x="325" y="262" font-size="24">6 completions in 12 contacts</text>
+<path d="M55 285H905" stroke="#c2c9ce"/>
+<text x="55" y="340" fill="#184b68" font-size="25" font-weight="700">Further evidence</text>
+<text x="325" y="340" font-size="24">Test reasons for returns</text>
+<path d="M55 363H905" stroke="#c2c9ce"/>
+</g></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" xml:lang="en" aria-labelledby="title description">
+<title id="title">Bodies, illness and care</title><desc id="description">Clinic: Diagnosis in a record. Experience: Shifts become difficult. Recognition: Document determines access to support.</desc>
+<rect width="960" height="440" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#142532">
+<text x="40" y="63" font-size="34" font-weight="700">Bodies, illness and care</text>
+<text x="40" y="104" font-size="23">Three perspectives on the same case</text>
+<path d="M40 126H920" stroke="#b6c0c7" stroke-width="2"/>
+<text x="55" y="184" fill="#184b68" font-size="25" font-weight="700">Clinic</text>
+<text x="325" y="184" font-size="24">Diagnosis in a record</text>
+<path d="M55 207H905" stroke="#c2c9ce"/>
+<text x="55" y="262" fill="#184b68" font-size="25" font-weight="700">Experience</text>
+<text x="325" y="262" font-size="24">Shifts become difficult</text>
+<path d="M55 285H905" stroke="#c2c9ce"/>
+<text x="55" y="340" fill="#184b68" font-size="25" font-weight="700">Recognition</text>
+<text x="325" y="340" font-size="24">Document determines access to support</text>
+<path d="M55 363H905" stroke="#c2c9ce"/>
+</g></svg>

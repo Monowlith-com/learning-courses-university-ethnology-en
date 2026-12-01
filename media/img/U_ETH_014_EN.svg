@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" xml:lang="en" aria-labelledby="title description">
+<title id="title">Work, provisioning and value</title><desc id="description">Paid: 12 minutes delivering. Unpaid: 18 minutes available and traveling. Share: 12 of 30 minutes · 40 percent.</desc>
+<rect width="960" height="440" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#142532">
+<text x="40" y="63" font-size="34" font-weight="700">Work, provisioning and value</text>
+<text x="40" y="104" font-size="23">Payment accounts for part of the time</text>
+<path d="M40 126H920" stroke="#b6c0c7" stroke-width="2"/>
+<text x="73" y="175" font-size="23">Paid · 12 minutes delivering</text>
+<text x="432" y="175" font-size="23">Unpaid · 18 minutes available and traveling</text>
+<rect x="73" y="201" width="326" height="70" fill="#1e5b79"/>
+<rect x="399" y="201" width="489" height="70" fill="#e6edf0" stroke="#697987"/>
+<text x="219" y="246" font-size="29" fill="#fff" font-weight="700">12</text>
+<text x="624" y="246" font-size="29" font-weight="700">18</text>
+<text x="73" y="328" font-size="25" font-weight="700">Share · 12 of 30 minutes · 40 percent</text>
+</g></svg>

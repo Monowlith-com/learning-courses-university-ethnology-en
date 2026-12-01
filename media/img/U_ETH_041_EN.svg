@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" xml:lang="en" aria-labelledby="title description">
+<title id="title">Environmental conflict and infrastructural comparison</title><desc id="description">Household: Record storage and travel. Municipality: Verify report and order. Region: Allocation and maintenance rules.</desc>
+<rect width="960" height="440" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#142532">
+<text x="40" y="63" font-size="29" font-weight="700">Environmental conflict and infrastructural comparison</text>
+<text x="40" y="104" font-size="23">Check links between levels</text>
+<path d="M40 126H920" stroke="#b6c0c7" stroke-width="2"/>
+<text x="55" y="184" fill="#184b68" font-size="25" font-weight="700">Household</text>
+<text x="325" y="184" font-size="24">Record storage and travel</text>
+<path d="M55 207H905" stroke="#c2c9ce"/>
+<text x="55" y="262" fill="#184b68" font-size="25" font-weight="700">Municipality</text>
+<text x="325" y="262" font-size="24">Verify report and order</text>
+<path d="M55 285H905" stroke="#c2c9ce"/>
+<text x="55" y="340" fill="#184b68" font-size="25" font-weight="700">Region</text>
+<text x="325" y="340" font-size="24">Allocation and maintenance rules</text>
+<path d="M55 363H905" stroke="#c2c9ce"/>
+</g></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" xml:lang="en" aria-labelledby="title description">
+<title id="title">Objects, knowledge, and collections in circulation</title><desc id="description">Object: Accession number for vessel. Image: Photograph with no recorded permission. Knowledge: Joint account of the object.</desc>
+<rect width="960" height="440" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#142532">
+<text x="40" y="63" font-size="31" font-weight="700">Objects, knowledge, and collections in circulation</text>
+<text x="40" y="104" font-size="23">Distinct paths in a collection case</text>
+<path d="M40 126H920" stroke="#b6c0c7" stroke-width="2"/>
+<text x="55" y="184" fill="#184b68" font-size="25" font-weight="700">Object</text>
+<text x="325" y="184" font-size="24">Accession number for vessel</text>
+<path d="M55 207H905" stroke="#c2c9ce"/>
+<text x="55" y="262" fill="#184b68" font-size="25" font-weight="700">Image</text>
+<text x="325" y="262" font-size="24">Photograph with no recorded permission</text>
+<path d="M55 285H905" stroke="#c2c9ce"/>
+<text x="55" y="340" fill="#184b68" font-size="25" font-weight="700">Knowledge</text>
+<text x="325" y="340" font-size="24">Joint account of the object</text>
+<path d="M55 363H905" stroke="#c2c9ce"/>
+</g></svg>

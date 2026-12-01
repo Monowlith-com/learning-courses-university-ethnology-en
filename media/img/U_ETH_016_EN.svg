@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" xml:lang="en" aria-labelledby="title description">
+<title id="title">Ethnicity and boundary-making</title><desc id="description">Self-description: Member of the ensemble. External label: Recorded as guest. Effect: Different stage access.</desc>
+<rect width="960" height="440" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#142532">
+<text x="40" y="63" font-size="34" font-weight="700">Ethnicity and boundary-making</text>
+<text x="40" y="104" font-size="23">Record criteria and effects separately</text>
+<path d="M40 126H920" stroke="#b6c0c7" stroke-width="2"/>
+<rect x="40" y="154" width="330" height="113" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="59" y="188" fill="#184b68" font-size="24" font-weight="700">Self-description</text>
+<text x="59" y="221" font-size="22"><tspan x="59" dy="0">Member of the ensemble</tspan></text>
+<rect x="40" y="292" width="330" height="113" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="59" y="326" fill="#184b68" font-size="24" font-weight="700">External label</text>
+<text x="59" y="359" font-size="22"><tspan x="59" dy="0">Recorded as guest</tspan></text>
+<rect x="596" y="226" width="324" height="118" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="615" y="260" fill="#184b68" font-size="24" font-weight="700">Effect</text>
+<text x="615" y="293" font-size="22"><tspan x="615" dy="0">Different stage access</tspan></text>
+<path d="M372 210H470V348H372M470 282H590" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M564 282H582L590 282" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M581 275L590 282L581 289" fill="none" stroke="#2b647e" stroke-width="3"/>
+</g></svg>
